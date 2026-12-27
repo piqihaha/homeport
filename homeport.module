@@ -1,0 +1,122 @@
+#!name=homeport
+#!desc=Claude、Google、支付与风控域名走备注为 🏠住宅出口-勿选 的住宅节点
+
+[Rule]
+# Anthropic IPv6 段经住宅代理会 502，先拒掉，客户端会自动回落 IPv4
+DOMAIN-SUFFIX,muse.ai,🏠住宅出口-勿选
+DOMAIN-SUFFIX,metaaivm.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,metaaiusercontent.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,meta.ai,🏠住宅出口-勿选
+DOMAIN-SUFFIX,museai.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,ecto1.ai,🏠住宅出口-勿选
+DOMAIN-SUFFIX,ecto1usercontent.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,meta-agents-apps.workers.dev,🏠住宅出口-勿选
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com,🏠住宅出口-勿选
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com,🏠住宅出口-勿选
+DOMAIN,imagine.meta.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,hatch.club,🏠住宅出口-勿选
+DOMAIN,node.hatch.one,🏠住宅出口-勿选
+DOMAIN,genai-hatch-realtime.facebook.com,🏠住宅出口-勿选
+DOMAIN,meta-ai-realtime.facebook.com,🏠住宅出口-勿选
+DOMAIN,shortwave.facebook.com,🏠住宅出口-勿选
+DOMAIN,ar-genai.graph.meta.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,ai.meta.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,aidemos.meta.com,🏠住宅出口-勿选
+# 鉴权（先注释，登录/重登失败再打开；打开后 FB/IG/Quest 登录也会走住宅出口）
+# DOMAIN,auth.meta.com,🏠住宅出口-勿选
+# DOMAIN,accountscenter.meta.com,🏠住宅出口-勿选
+# DOMAIN,meta.graph.meta.com,🏠住宅出口-勿选
+# DOMAIN,ar.graph.meta.com,🏠住宅出口-勿选
+# DOMAIN,graph.facebook.com,🏠住宅出口-勿选
+# DOMAIN,b-graph.facebook.com,🏠住宅出口-勿选
+# DOMAIN,www.facebook.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,oray.com,DIRECT
+IP-CIDR6,2607:6bc0::/48,REJECT,no-resolve
+IP-CIDR6,2607:6bc0:11::/48,REJECT,no-resolve
+#DOMAIN-SUFFIX,x.com,🏠住宅出口-勿选
+#   DOMAIN-SUFFIX,twitter.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,sheerid.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,claude.ai,🏠住宅出口-勿选
+DOMAIN-SUFFIX,claude.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,clau.de,🏠住宅出口-勿选
+DOMAIN-SUFFIX,anthropic.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,play.google.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,claudeusercontent.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,claudemcpcontent.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,modelcontextprotocol.io,🏠住宅出口-勿选
+# DOMAIN-KEYWORD,twitter,🏠住宅出口-勿选
+DOMAIN-KEYWORD,sheerid,🏠住宅出口-勿选
+DOMAIN-KEYWORD,anthropic,🏠住宅出口-勿选
+DOMAIN-KEYWORD,claude,🏠住宅出口-勿选
+DOMAIN-KEYWORD,google,🏠住宅出口-勿选
+IP-CIDR,160.79.104.0/21,🏠住宅出口-勿选,no-resolve
+IP-ASN,399358,🏠住宅出口-勿选,no-resolve
+DOMAIN-SUFFIX,sentry.io,🏠住宅出口-勿选
+DOMAIN-KEYWORD,browser-intake,🏠住宅出口-勿选
+DOMAIN-SUFFIX,datadoghq.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,growthbook.io,🏠住宅出口-勿选
+DOMAIN-SUFFIX,usefathom.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,segment.io,🏠住宅出口-勿选
+DOMAIN-SUFFIX,siftscience.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,intercom.io,🏠住宅出口-勿选
+DOMAIN-SUFFIX,intercomcdn.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,hcaptcha.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,challenges.cloudflare.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,recaptcha.net,🏠住宅出口-勿选
+DOMAIN-SUFFIX,stripe.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,stripe.network,🏠住宅出口-勿选
+DOMAIN-SUFFIX,stripecdn.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,withpersona.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,google.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,googleapis.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,gstatic.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,googleusercontent.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,gmail.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,webshare.io,🏠住宅出口-勿选
+DOMAIN-SUFFIX,ipinfo.io,🏠住宅出口-勿选
+DOMAIN,daily-cloudcode-pa.googleapis.com,🏠住宅出口-勿选
+DOMAIN,cloudcode-pa.googleapis.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,antigravity.google,🏠住宅出口-勿选
+DOMAIN,antigravity-unleash.goog,🏠住宅出口-勿选
+DOMAIN-SUFFIX,deepmind.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,google.dev,🏠住宅出口-勿选
+DOMAIN-SUFFIX,goog,🏠住宅出口-勿选
+DOMAIN,safebrowsing.googleapis.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,services.googleapis.cn,🏠住宅出口-勿选
+DOMAIN-SUFFIX,googleapis.cn,🏠住宅出口-勿选
+DOMAIN-SUFFIX,gstatic.cn,🏠住宅出口-勿选
+DOMAIN-SUFFIX,google.cn,🏠住宅出口-勿选
+DOMAIN-SUFFIX,google.com.hk,🏠住宅出口-勿选
+DOMAIN-SUFFIX,google,🏠住宅出口-勿选
+DOMAIN-SUFFIX,googlemail.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,youtube.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,youtu.be,🏠住宅出口-勿选
+DOMAIN-SUFFIX,ytimg.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,ggpht.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,googlevideo.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,gvt1.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,gvt2.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,gvt3.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,1e100.net,🏠住宅出口-勿选
+DOMAIN-SUFFIX,g.co,🏠住宅出口-勿选
+DOMAIN-SUFFIX,goo.gl,🏠住宅出口-勿选
+DOMAIN-SUFFIX,withgoogle.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,android.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,chrome.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,chromium.org,🏠住宅出口-勿选
+DOMAIN-SUFFIX,appspot.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,firebaseio.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,firebaseapp.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,crashlytics.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,google-analytics.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,googletagmanager.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,googletagservices.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,googlesyndication.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,googleadservices.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,doubleclick.net,🏠住宅出口-勿选
+DOMAIN-SUFFIX,app-measurement.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,blogger.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,blogspot.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,web.dev,🏠住宅出口-勿选
+DOMAIN-KEYWORD,google,🏠住宅出口-勿选
+DOMAIN-KEYWORD,gmail,🏠住宅出口-勿选
