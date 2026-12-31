@@ -3,6 +3,8 @@
 
 [Rule]
 # Anthropic IPv6 段经住宅代理会 502，先拒掉，客户端会自动回落 IPv4
+DOMAIN-SUFFIX,apple.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,icloud.com,🏠住宅出口-勿选
 DOMAIN-SUFFIX,muse.ai,🏠住宅出口-勿选
 DOMAIN-SUFFIX,metaaivm.com,🏠住宅出口-勿选
 DOMAIN-SUFFIX,metaaiusercontent.com,🏠住宅出口-勿选
